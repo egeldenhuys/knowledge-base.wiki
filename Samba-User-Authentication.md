@@ -36,5 +36,5 @@ Retype SMB password: *******
 
 **5. Restart samba server**
 ```
-$ service smb restart
+$ sudo service smbd restart
 ```
