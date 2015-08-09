@@ -1,21 +1,21 @@
 Samba User Authentication
 =========================
 
-1. Add the user to the samba database
+**1. Add the user to the samba database**
 ```
 $ smbpasswd -a <user>
 New SMB password: ********
 Retype SMB password: *******
 ````
 
-2. Enable User-Level Security Mode. Enable Encrypted passwords
+**2. Enable User-Level Security Mode. Enable Encrypted passwords**
 ```
 [global]
     security = user
     encrypt passwords = yes
 ```
 
-3. Add the user to a share
+**3. Add the user to a share**
 ```
 [my-share]
     comment = Bob's shared folder
@@ -24,7 +24,7 @@ Retype SMB password: *******
     writeable = yes
 ```
 
-4. Guest access
+**4. Guest access**
 ```
 [public]
     comment = Public files
@@ -32,4 +32,9 @@ Retype SMB password: *******
     guest ok = yes
     guest account = ftp
     guest only = yes
+```
+
+**5. Restart samba server**
+```
+$ service smb restart
 ```
