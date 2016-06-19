@@ -1,0 +1,8 @@
+- [Home](home)
+- **Research**
+    - [Backups](Backups)
+    - [Client Backups](Client-Backups)
+    - [Data Synchronization](Data-Synchronization)
+    - [Dropbox Alternative](Dropbox-Alternative)
+    - [git-annex](git-annex)
+    - [Self Hosted Dropbox Alternative](Self-Hosted-Dropbox-Alternative)
