@@ -14,7 +14,7 @@ Drivers:
  - UPGRADE
  - USB Filter
  - SMBus Driver
- - ...
+ - NO Eratta fix
 
 ```
 Computer:      Samsung 305V4A/305V5A/3415VA
