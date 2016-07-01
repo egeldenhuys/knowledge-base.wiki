@@ -16,8 +16,8 @@ Drivers:
  - SMBus Driver
  - NO Eratta fix
 
-bios update:
-
+bios update using samsung tool:
+07PW -> 09PW
 ```
 Computer:      Samsung 305V4A/305V5A/3415VA
 CPU:           AMD A8-3510MX (LN1-B0 (Llano))
