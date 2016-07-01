@@ -9,8 +9,6 @@ Drivers:
     - Display Driver
     - HDMI Audio Driver
     - Settings
-- https://support.amd.com/en-us/download/chipset?os=Windows+10+-+64
-    - radeon-crimson-16.4.2-sb-sata-ahci-win10-win8.1-win7-64bit
 
 ```
 Computer:      Samsung 305V4A/305V5A/3415VA
