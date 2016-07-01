@@ -6,11 +6,14 @@ Drivers:
     - QCA_WLAN_Driver_1.0.0.1
 - https://support.amd.com/en-us/download/desktop/legacy?product=legacy3&os=Windows+7+-+64
     - non-whql-64bit-nieg-radeon-crimson-16.2.1-win10-win8.1-win7-feb27
-    - Display Driver
+    - AMD Display Driver
     - HDMI Audio Driver
-    - Settings
+    - AMD Radeon Settings
 - https://support.amd.com/en-us/download/chipset?os=Windows+10+-+64
     - radeon-crimson-16.4.2-sb-sata-ahci-win10-win8.1-win7-64bit
+ - USB Filter
+ - SMBus Driver
+ - ...
 
 ```
 Computer:      Samsung 305V4A/305V5A/3415VA
