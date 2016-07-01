@@ -11,6 +11,7 @@ Drivers:
     - AMD Radeon Settings
 - https://support.amd.com/en-us/download/chipset?os=Windows+10+-+64
     - radeon-crimson-16.4.2-sb-sata-ahci-win10-win8.1-win7-64bit
+ - UPGRADE
  - USB Filter
  - SMBus Driver
  - ...
