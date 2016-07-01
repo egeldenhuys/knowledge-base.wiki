@@ -2,8 +2,13 @@ NP305V5A-T04AU
 
 Drivers:
 - http://www.samsung.com/au/support/model/NP305V5A-T04AU
-- ~~[SW Update](http://www.samsung.com/hk_en/support/category/pcperipheralsprinter/notebooknetbook/notebook)~~
 - https://support.amd.com/en-us/download/desktop/legacy?product=legacy3&os=Windows+7+-+64
+- https://support.amd.com/en-us/download/chipset?os=Windows+10+-+64
+
+
+- LAN_7.44.421.2011
+- QCA_WLAN_Driver_1.0.0.1
+- non-whql-64bit-nieg-radeon-crimson-16.2.1-win10-win8.1-win7-feb27
 
 ```
 Computer:      Samsung 305V4A/305V5A/3415VA
